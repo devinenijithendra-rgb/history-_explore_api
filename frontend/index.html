@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HistoryExplorer AI | Discover the Past</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            ⌛ HistoryExplorer <span>AI</span>
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#explore">Explore</a>
+            <a href="#events">Historical Events</a>
+            <a href="#saved">Saved Topics</a>
+            <a href="#about">About</a>
+            <a href="#login" class="nav-login">Login</a>
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <div class="hero-tag">
+                ✦ YOUR JOURNEY THROUGH TIME STARTS HERE
+            </div>
+
+            <h1>
+                Discover the <span>Past.</span><br>
+                Understand the <span>World.</span>
+            </h1>
+
+            <p>
+                Travel through centuries, explore powerful civilizations,
+                discover legendary personalities and understand the events
+                that shaped our world with Artificial Intelligence.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#explore" class="primary-btn">
+                    Start Exploring →
+                </a>
+
+                <a href="#events" class="secondary-btn">
+                    Discover History
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <h3>100+</h3>
+                    <p>Historical Topics</p>
+                </div>
+
+                <div>
+                    <h3>AI</h3>
+                    <p>Smart Explanations</p>
+                </div>
+
+                <div>
+                    <h3>24/7</h3>
+                    <p>Learning Access</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+            <div class="image-overlay">
+                <span>THE STORY OF HUMANITY</span>
+                <h2>Every Era Has a Story</h2>
+                <p>Explore the moments that changed history.</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- EXPLORE SECTION -->
+    <section class="explore section" id="explore">
+
+        <div class="section-heading">
+            <span class="small-heading">AI HISTORY EXPLORER</span>
+            <h2>What do you want to <span>discover?</span></h2>
+            <p>
+                Enter any historical topic and let AI explain its story.
+            </p>
+        </div>
+
+        <div class="search-box">
+
+            <span class="search-icon">⌕</span>
+
+            <input
+                type="text"
+                id="historySearch"
+                placeholder="Search Indian Independence, World War II, Ancient Egypt..."
+            >
+
+            <button id="searchBtn">Explore →</button>
+
+        </div>
+
+        <div id="historyResult" class="history-result">
+            <div class="empty-result">
+                <span>📜</span>
+                <h3>Your historical story starts here</h3>
+                <p>Search for a topic to receive an AI-powered explanation.</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- HISTORICAL EVENTS -->
+    <section class="events section" id="events">
+
+        <div class="section-heading">
+            <span class="small-heading">EXPLORE THE TIMELINE</span>
+            <h2>Popular Historical <span>Events</span></h2>
+            <p>
+                Discover important moments from different periods of history.
+            </p>
+        </div>
+
+        <div id="eventsContainer" class="events-grid">
+            <p>Loading historical events...</p>
+        </div>
+
+    </section>
+
+
+    <!-- SAVED TOPICS -->
+    <section class="saved section" id="saved">
+
+        <div class="section-heading">
+            <span class="small-heading">YOUR PERSONAL COLLECTION</span>
+            <h2>Your Saved <span>Topics</span></h2>
+            <p>Keep your favourite historical discoveries in one place.</p>
+        </div>
+
+        <button id="bookmarksButton" class="primary-btn">
+            View Saved Topics
+        </button>
+
+        <div id="bookmarksContainer" class="events-grid">
+            <p>Login to view your saved topics.</p>
+        </div>
+
+    </section>
+
+
+    <!-- LOGIN AND REGISTER -->
+    <section class="login-section section" id="login">
+
+        <div class="section-heading">
+            <span class="small-heading">JOIN OUR COMMUNITY</span>
+            <h2>Continue Your <span>Journey</span></h2>
+            <p>Create an account to save and revisit historical topics.</p>
+        </div>
+
+        <div class="auth-container">
+
+            <!-- LOGIN -->
+            <div class="auth-card">
+
+                <div class="auth-icon">👤</div>
+
+                <h2>Welcome Back</h2>
+                <p>Login to your account</p>
+
+                <input
+                    type="email"
+                    id="loginEmail"
+                    placeholder="Email address"
+                >
+
+                <input
+                    type="password"
+                    id="loginPassword"
+                    placeholder="Password"
+                >
+
+                <button id="loginButton" class="auth-btn">
+                    Login
+                </button>
+
+            </div>
+
+
+            <!-- REGISTER -->
+            <div class="auth-card">
+
+                <div class="auth-icon">✨</div>
+
+                <h2>Create Account</h2>
+                <p>Start your history journey today</p>
+
+                <input
+                    type="email"
+                    id="signupEmail"
+                    placeholder="Email address"
+                >
+
+                <input
+                    type="password"
+                    id="signupPassword"
+                    placeholder="Create password"
+                >
+
+                <button id="signupButton" class="auth-btn">
+                    Register
+                </button>
+
+            </div>
+
+        </div>
+
+        <button id="logoutButton" class="logout-btn">
+            Logout
+        </button>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about section" id="about">
+
+        <div class="about-content">
+
+            <span class="small-heading">ABOUT OUR PLATFORM</span>
+
+            <h2>History is more than just <span>dates.</span></h2>
+
+            <p>
+                HistoryExplorer AI is an educational platform designed
+                to make learning history simple, engaging and interactive.
+
+                Using Artificial Intelligence, students can explore
+                historical events, understand their causes, discover
+                important personalities and learn about their impacts.
+
+                Our goal is to make the past easier to understand
+                and more interesting to explore.
+            </p>
+
+            <a href="#explore" class="primary-btn">
+                Explore History →
+            </a>
+
+        </div>
+
+        <div class="about-symbol">
+            🏛️
+        </div>
+
+    </section>
+
+
+    <!-- MESSAGE -->
+    <div id="message" class="message" style="display:none;"></div>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            ⌛ HistoryExplorer <span>AI</span>
+        </div>
+
+        <p>Discover the past. Understand the present. Shape the future.</p>
+
+        <p class="copyright">
+            © 2026 HistoryExplorer AI | All Rights Reserved
+        </p>
+
+    </footer>
+
+
+    <!-- SCRIPTS -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
